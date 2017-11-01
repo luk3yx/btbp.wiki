@@ -16,12 +16,22 @@ Codes are numerical commands. `btbp` clients are required to allow for any numbe
 - `001` (`PRIVS`): This asks a bot what special privileges it has. The bot should return it in an array format (`['admin', 'mode/+o']`)
 - `002` (`MODE`): This allows bots to set modes on behalf of other bots. This requires a special permission to use.
 - `003` (`WHOAMI`): This returns a hostmask. It will probably be changed or removed in the future.
-- `004` (`PREFIX`): This returns the bot's prefix.
+- `004` (`HOSTMASK`): This returns the bot's prefix.
 - `005` (`VERSION`): Returns the bot's version in a bot-readable format.
 
 ## Response codes
-Response codes normally use the same number as the commands, replacing the first `0` with a `2`.
+- `200` (`PONG`): Reply to a `ping` request sent.
+- `201` (`PRIV_LIST`): A python-readable list of special privileges, a response to the `PRIVS` command.
+- `202` (`DONE`): The bot acknowledges the reply, and that you have the correct permissions.
+- `203` (`HOSTMASK`): Returns your current hostmask.
+- `204` (`PREFIX`): Returns the sender's prefix.
+- `205` (`VERSION`): The bot's version, in an easy-to-read format.
 
 ## List of known errors
-- `100`: Protocol mismatch.
-- `101`: Command not found.
+- `100` (`PROTO_MISMATCH`): Protocol mismatch.
+- `101` (`INV_COMMAND`): Command not found.
+- `102` (`BAD_PARAMS`): Bad parameters.
+- `103` (`PERM_DENIED`): Permission denied.
+
+## More info or updated lists
+If this list is out-of-date or you want more information on what is actually sent, please read [numerics.py](https://github.com/luk3yx/btbp/blob/master/numerics.py).
