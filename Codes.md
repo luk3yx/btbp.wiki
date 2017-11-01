@@ -12,7 +12,7 @@ Codes are numerical commands. `btbp` clients are required to allow for any numbe
 - `2xx`: Normal responses.
 
 ## List of known commands
-- `000` (`PING`): A `ping` request. Clients are required to reply with a `1xx PONG`, with parameters (if any are supplied).
+- `000` (`PING`): A `ping` request. Clients are required to reply with a `2xx PONG`, with parameters (if any are supplied).
 - `001` (`PRIVS`): This asks a bot what special privileges it has. The bot should return it in an array format (`['admin', 'mode/+o']`)
 - `002` (`MODE`): This allows bots to set modes on behalf of other bots. This requires a special permission to use.
 - `003` (`WHOAMI`): This returns a hostmask. It will probably be changed or removed in the future.
