@@ -18,6 +18,7 @@ Codes are numerical commands. `btbp` clients are required to allow for any numbe
 - `003` (`WHOAMI`): This returns a hostmask. It will probably be changed or removed in the future.
 - `004` (`HOSTMASK`): This returns the bot's prefix.
 - `005` (`VERSION`): Returns the bot's version in a bot-readable format.
+- `006` (`UNIX`): Returns the output of a UNIX-like command. Do not execute the command blindly here, choose from a list and ignore options unless required.
 
 ## Response codes
 - `200` (`PONG`): Reply to a `ping` request sent.
@@ -26,6 +27,7 @@ Codes are numerical commands. `btbp` clients are required to allow for any numbe
 - `203` (`HOSTMASK`): Returns your current hostmask.
 - `204` (`PREFIX`): Returns the sender's prefix.
 - `205` (`VERSION`): The bot's version, in an easy-to-read format.
+- `206` (`UNIX`): Returns the output of the requested command.
 
 ## List of known errors
 - `100` (`PROTO_MISMATCH`): Protocol mismatch.
